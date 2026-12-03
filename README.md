@@ -13,10 +13,10 @@ Trained on 2021-22 to 2024-25 and tested on the unseen 2025-26 season (375 match
 
 | Model | Accuracy |
 |---|---|
-| Always guess "home win" (baseline) | 42.4% |
-| Logistic Regression, recent form only | 48.0% |
-| Logistic Regression, Elo ratings only | 50.1% |
-| Logistic Regression, form + Elo | 50.4% |
+| Always guess "home win" (baseline) | 44.6% |
+| Logistic Regression, recent form only | 47.9% |
+| Logistic Regression, Elo ratings only | 48.4% |
+| Logistic Regression, form + Elo | 49.2% |
 
 **Goals (Poisson regression, mean absolute error, lower is better)**
 
